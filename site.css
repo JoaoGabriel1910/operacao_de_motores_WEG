@@ -258,3 +258,66 @@ p {
 .cartao p:last-child {
   margin-bottom: 0;
 }
+
+/* ---------- Dados técnicos (motores) ---------- */
+.ficha {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+  gap: 1px;
+  background: var(--weg-cinza-200);
+  border: 1px solid var(--weg-cinza-200);
+  border-radius: var(--raio);
+  overflow: hidden;
+}
+
+.ficha__item {
+  background: var(--weg-branco);
+  padding: 1rem;
+}
+
+.ficha__rotulo {
+  display: block;
+  font-size: 0.85rem;
+  color: var(--weg-cinza-600);
+}
+
+.ficha__valor {
+  font-size: 1.4rem;
+  font-weight: 700;
+  color: var(--weg-azul-escuro);
+}
+
+/* ---------- Tabelas ---------- */
+.tabela-wrap {
+  overflow-x: auto;
+  border: 1px solid var(--weg-cinza-200);
+  border-radius: var(--raio);
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  background: var(--weg-branco);
+  font-size: 0.95rem;
+}
+
+th,
+td {
+  padding: 0.85rem 1rem;
+  text-align: left;
+  white-space: nowrap;
+}
+
+thead th {
+  background: var(--weg-azul);
+  color: var(--weg-branco);
+  font-weight: 600;
+}
+
+tbody tr:nth-child(even) {
+  background: var(--weg-cinza-100);
+}
+
+tbody tr:hover {
+  background: var(--weg-azul-claro);
+}
