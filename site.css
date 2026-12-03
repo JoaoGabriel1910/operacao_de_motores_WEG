@@ -321,3 +321,61 @@ tbody tr:nth-child(even) {
 tbody tr:hover {
   background: var(--weg-azul-claro);
 }
+
+/* ---------- Status (Pendente, Concluída, Aprovado, Reprovado) ---------- */
+.selo {
+  display: inline-block;
+  padding: 0.15rem 0.7rem;
+  font-size: 0.85rem;
+  font-weight: 700;
+  border-radius: 999px;
+}
+
+.selo--ok       { color: var(--ok);     background: var(--ok-fundo); }
+.selo--pendente { color: var(--alerta); background: var(--alerta-fundo); }
+.selo--erro     { color: var(--erro);   background: var(--erro-fundo); }
+
+/* ---------- Formulários ---------- */
+.formulario {
+  display: grid;
+  gap: 1.25rem;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  background: var(--weg-branco);
+  border: 1px solid var(--weg-cinza-200);
+  border-radius: var(--raio);
+  padding: 1.75rem;
+}
+
+.campo {
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+}
+
+.campo label {
+  font-weight: 600;
+  font-size: 0.95rem;
+}
+
+.campo input,
+.campo select,
+.campo textarea {
+  font: inherit;
+  padding: 0.7rem 0.85rem;
+  color: var(--weg-texto);
+  background: var(--weg-branco);
+  border: 1px solid #aab4be;
+  border-radius: var(--raio);
+}
+
+.campo input:focus,
+.campo select:focus,
+.campo textarea:focus {
+  outline: none;
+  border-color: var(--weg-azul);
+  box-shadow: 0 0 0 3px rgba(0, 119, 200, 0.25);
+}
+
+.formulario__acoes {
+  grid-column: 1 / -1;
+}
