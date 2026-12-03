@@ -379,3 +379,74 @@ tbody tr:hover {
 .formulario__acoes {
   grid-column: 1 / -1;
 }
+
+/* ---------- Rodapé ---------- */
+.rodape {
+  background: var(--weg-azul-escuro);
+  color: #c9dbec;
+  padding: 3rem 0 1.5rem;
+}
+
+.rodape a {
+  color: var(--weg-branco);
+}
+
+.rodape__colunas {
+  display: grid;
+  gap: 2rem;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  margin-bottom: 2rem;
+}
+
+.rodape h4 {
+  color: var(--weg-branco);
+  font-size: 1rem;
+}
+
+.rodape ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.rodape li {
+  margin-bottom: 0.4rem;
+}
+
+.rodape__copy {
+  border-top: 1px solid rgba(255, 255, 255, 0.2);
+  padding-top: 1rem;
+  font-size: 0.9rem;
+}
+
+/* ---------- Responsivo ---------- */
+@media (max-width: 720px) {
+  .topo__barra {
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 0.75rem 0;
+  }
+
+  .menu {
+    flex-wrap: wrap;
+  }
+
+  .secao {
+    padding: 3rem 0;
+  }
+
+  .heroi {
+    padding: 3.5rem 0;
+  }
+}
+
+/* ---------- Acessibilidade: respeita quem reduz animações ---------- */
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  * {
+    transition: none !important;
+  }
+}
