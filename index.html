@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Controle de Motores - Estilo WEG</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+
+  <header class="topo">
+    <div class="container topo__barra">
+      <a class="logo" href="#">WEG</a>
+      <nav aria-label="Principal">
+        <ul class="menu">
+          <li><a href="#motores" aria-current="page">Motores</a></li>
+          <li><a href="#entregas">Entregas</a></li>
+          <li><a href="#cadastro">Cadastro</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+
+  <main>
+    <section class="heroi">
+      <div class="container">
+        <h1>Controle de motores, do recebimento à entrega</h1>
+        <p>Registre motores, acompanhe entregas e acesse os resultados das inspeções de qualidade.</p>
+        <div class="heroi__acoes">
+          <a class="botao botao--claro" href="#cadastro">Cadastrar motor</a>
+          <a class="botao botao--contorno" style="color:#fff;border-color:#fff" href="#entregas">Ver entregas</a>
+        </div>
+      </div>
+    </section>
+
+
+    <section class="secao" id="motores">
+      <div class="container">
+        <div class="secao__titulo"><h2>Linhas de motores</h2></div>
+        <div class="grade">
+          <article class="cartao"><h3>W22</h3><p>Alto rendimento IR3 Premium para uso industrial geral.</p></article>
+          <article class="cartao"><h3>W21</h3><p>Carcaça em alumínio, leve e indicada para potências menores.</p></article>
+          <article class="cartao"><h3>W50</h3><p>Motores de grande porte para aplicações pesadas.</p></article>
+          <article class="cartao"><h3>W22X</h3><p>À prova de explosão para áreas classificadas.</p></article>
+        </div>
+
+
+        <div class="secao__titulo" style="margin-top:3rem"><h2>Ficha técnica</h2></div>
+        <div class="ficha">
+          <div class="ficha__item"><span class="ficha__rotulo">Potência</span><span class="ficha__valor">10 CV</span></div>
+          <div class="ficha__item"><span class="ficha__rotulo">Tensão</span><span class="ficha__valor">380 V</span></div>
+          <div class="ficha__item"><span class="ficha__rotulo">Corrente nominal</span><span class="ficha__valor">14,8 A</span></div>
+          <div class="ficha__item"><span class="ficha__rotulo">Proteção</span><span class="ficha__valor">IP55</span></div>
+        </div>
+      </div>
+    </section>
+
+
+    <section class="secao secao--cinza" id="entregas">
+      <div class="container">
+        <div class="secao__titulo"><h2>Entregas</h2></div>
+        <div class="tabela-wrap">
+          <table>
+            <thead>
+              <tr><th>Código</th><th>Modelo</th><th>Potência</th><th>Cliente</th><th>Data</th><th>Status</th></tr>
+            </thead>
+            <tbody>
+              <tr><td>1</td><td>W22 IR3 Premium</td><td>10 CV</td><td>Indústria Alfa</td><td>03/12/2026</td><td><span class="selo selo--pendente">Pendente</span></td></tr>
+              <tr><td>2</td><td>W21 Alumínio</td><td>2 CV</td><td>Metalúrgica Beta</td><td>02/12/2026</td><td><span class="selo selo--ok">Concluída</span></td></tr>
+              <tr><td>3</td><td>W50 Industrial</td><td>150 CV</td><td>Mineração Gama</td><td>01/12/2026</td><td><span class="selo selo--erro">Reprovado</span></td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+
+    <section class="secao" id="cadastro">
+      <div class="container">
+        <div class="secao__titulo"><h2>Cadastrar motor</h2></div>
+        <div class="formulario">
+          <div class="campo"><label for="serie">Número de série</label><input id="serie" type="text"></div>
+          <div class="campo"><label for="linha">Linha</label>
+            <select id="linha"><option>W22</option><option>W21</option><option>W50</option><option>W60</option></select>
+          </div>
+          <div class="campo"><label for="potencia">Potência (CV)</label><input id="potencia" type="number" step="0.1"></div>
+          <div class="campo"><label for="cliente">Cliente</label><input id="cliente" type="text"></div>
+          <div class="formulario__acoes"><button class="botao" type="button">Salvar motor</button></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+
+  <footer class="rodape">
+    <div class="container">
+      <div class="rodape__colunas">
+        <div><h4>Produtos</h4><ul><li><a href="#">Motores elétricos</a></li><li><a href="#">Inversores</a></li></ul></div>
+        <div><h4>Suporte</h4><ul><li><a href="#">Contato</a></li><li><a href="#">Assistência técnica</a></li></ul></div>
+      </div>
+      <p class="rodape__copy">Projeto de estudo inspirado no visual da WEG.</p>
+    </div>
+  </footer>
+
+
+</body>
+</html>
