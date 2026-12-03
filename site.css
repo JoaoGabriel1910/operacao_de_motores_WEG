@@ -161,3 +161,47 @@ p {
   color: var(--weg-azul);
   border-bottom-color: var(--weg-azul);
 }
+
+/* ---------- Botões ---------- */
+.botao {
+  display: inline-block;
+  padding: 0.8rem 1.6rem;
+  font: inherit;
+  font-weight: 700;
+  text-decoration: none;
+  text-align: center;
+  color: var(--weg-branco);
+  background: var(--weg-azul);
+  border: 2px solid var(--weg-azul);
+  border-radius: var(--raio);
+  cursor: pointer;
+  transition: background 0.2s, color 0.2s, border-color 0.2s;
+}
+
+.botao:hover {
+  background: var(--weg-azul-escuro);
+  border-color: var(--weg-azul-escuro);
+  color: var(--weg-branco);
+}
+
+.botao--contorno {
+  background: transparent;
+  color: var(--weg-azul);
+}
+
+.botao--contorno:hover {
+  background: var(--weg-azul);
+  color: var(--weg-branco);
+}
+
+.botao--claro {
+  background: var(--weg-branco);
+  color: var(--weg-azul-escuro);
+  border-color: var(--weg-branco);
+}
+
+.botao--claro:hover {
+  background: var(--weg-azul-claro);
+  border-color: var(--weg-azul-claro);
+  color: var(--weg-azul-escuro);
+}
