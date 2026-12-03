@@ -205,3 +205,56 @@ p {
   border-color: var(--weg-azul-claro);
   color: var(--weg-azul-escuro);
 }
+
+/* ---------- Herói ---------- */
+.heroi {
+  color: var(--weg-branco);
+  background:
+    linear-gradient(105deg, var(--weg-azul-escuro) 0%, var(--weg-azul) 60%, var(--weg-azul-medio) 100%);
+  padding: 6rem 0;
+}
+
+.heroi h1 {
+  color: var(--weg-branco);
+  max-width: 18ch;
+}
+
+.heroi p {
+  font-size: 1.2rem;
+  color: #dbe9f6;
+}
+
+.heroi__acoes {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+  margin-top: 2rem;
+}
+
+/* ---------- Grades e cartões ---------- */
+.grade {
+  display: grid;
+  gap: 1.5rem;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+}
+
+.cartao {
+  background: var(--weg-branco);
+  border: 1px solid var(--weg-cinza-200);
+  border-top: 4px solid var(--weg-azul);
+  border-radius: var(--raio);
+  padding: 1.5rem;
+  transition: box-shadow 0.2s;
+}
+
+.cartao:hover {
+  box-shadow: var(--sombra);
+}
+
+.cartao h3 {
+  margin-bottom: 0.4em;
+}
+
+.cartao p:last-child {
+  margin-bottom: 0;
+}
