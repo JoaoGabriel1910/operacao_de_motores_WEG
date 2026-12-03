@@ -1,0 +1,23 @@
+:root {
+  --weg-azul: #00579d;
+  --weg-azul-escuro: #003a6b;
+  --weg-azul-medio: #0077c8;
+  --weg-azul-claro: #e6eff7;
+  --weg-cinza-100: #f3f5f7;
+  --weg-cinza-200: #dfe4e9;
+  --weg-cinza-600: #5b6875;
+  --weg-texto: #1b2733;
+  --weg-branco: #ffffff;
+
+  --ok: #1e7e4a;
+  --ok-fundo: #e3f4ea;
+  --alerta: #a76100;
+  --alerta-fundo: #fff2dc;
+  --erro: #b3261e;
+  --erro-fundo: #fde8e6;
+
+  --fonte: "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  --raio: 4px;
+  --largura-max: 1180px;
+  --sombra: 0 2px 8px rgba(0, 58, 107, 0.12);
+}
